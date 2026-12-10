@@ -1,0 +1,13 @@
+node_modules/
+web/dist/
+.env
+
+
+# real question bank + answer key: keep out of git
+questions/
+.vercel
+.env*.local
+.env*
+!.env.example
+.playwright-mcp/
+.DS_Store

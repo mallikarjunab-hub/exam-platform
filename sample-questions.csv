@@ -1,0 +1,61 @@
+section,question,option_a,option_b,option_c,option_d,correct
+1,What is the output of 7 % 3 in most programming languages?,1,2,3,0,A
+1,Which data structure uses FIFO order?,Stack,Queue,Tree,Graph,B
+1,Which of these is not a primitive data type in Java?,int,boolean,String,char,C
+1,What does HTML stand for?,Hyper Text Markup Language,High Transfer Machine Language,Hyperlink Text Mode Language,None of these,A
+1,Which keyword declares a constant in JavaScript?,var,let,const,static,C
+1,Binary of decimal 10 is?,1010,1001,1100,1110,A
+1,Which sorting algorithm has worst case O(n log n)?,Bubble sort,Merge sort,Insertion sort,Selection sort,B
+1,What is the time complexity of binary search?,O(n),O(log n),O(n^2),O(1),B
+1,Which SQL command removes all rows but keeps the table?,DROP,DELETE,TRUNCATE,REMOVE,C
+1,Which protocol is used to send email?,HTTP,FTP,SMTP,SNMP,C
+1,Which of these is a NoSQL database?,MySQL,PostgreSQL,MongoDB,Oracle,C
+1,What does CPU stand for?,Central Process Unit,Central Processing Unit,Computer Processing Unit,Control Processing Unit,B
+1,Which layer of OSI handles routing?,Transport,Network,Data link,Session,B
+1,In OOP what does encapsulation mean?,Hiding data,Multiple forms,Inheritance,Overloading,A
+1,Which HTTP status code means Not Found?,200,301,404,500,C
+1,Which of these is an interpreted language?,C,C++,Python,Rust,C
+1,Git command to create a new branch?,git branch,git clone,git commit,git push,A
+1,What is 2^10?,1000,1024,2048,512,B
+1,Which of these is a valid IPv4 address?,256.1.1.1,192.168.1.1,1.1.1,300.300.1.1,B
+1,Which loop runs at least once?,for,while,do-while,foreach,C
+2,If 3x + 5 = 20 then x = ?,3,5,15,25,B
+2,Average of 10 20 30 40 50 is?,25,30,35,40,B
+2,What is 15% of 200?,20,25,30,35,C
+2,A train travels 120 km in 2 hours. Speed?,40 km/h,50 km/h,60 km/h,70 km/h,C
+2,Next number: 2 6 12 20 30 ?,40,42,44,48,B
+2,Square root of 144?,10,11,12,13,C
+2,If a:b = 2:3 and b:c = 4:5 then a:c = ?,8:15,2:5,4:5,6:15,A
+2,LCM of 4 and 6?,8,12,24,2,B
+2,Simple interest on 1000 at 10% for 2 years?,100,150,200,250,C
+2,Odd one out: 3 5 7 9 11,3,7,9,11,C
+2,Area of circle with radius 7 (pi=22/7)?,144,154,164,174,B
+2,Sum of angles in a triangle?,90,180,270,360,B
+2,Probability of a head in one coin toss?,0,0.25,0.5,1,C
+2,10! / 9! = ?,9,10,90,100,B
+2,If today is Monday what day is it after 100 days?,Monday,Tuesday,Wednesday,Thursday,C
+2,Value of 0.25 as a fraction?,1/2,1/3,1/4,1/5,C
+2,Perimeter of a square with side 6?,12,18,24,36,C
+2,A man buys for 80 and sells for 100. Profit %?,20,25,30,40,B
+2,Smallest prime number?,0,1,2,3,C
+2,100 divided by 0.5?,50,100,200,500,C
+3,Choose the correct spelling,Recieve,Receive,Receeve,Receve,B
+3,Synonym of abundant?,Scarce,Plentiful,Rare,Little,B
+3,Antonym of ancient?,Old,Modern,Antique,Aged,B
+3,Fill in: She ___ to school every day.,go,goes,going,gone,B
+3,Which is a noun?,Run,Quickly,Happiness,Beautiful,C
+3,Plural of child?,Childs,Children,Childes,Childrens,B
+3,Which sentence is correct?,He don't like it,He doesn't likes it,He doesn't like it,He not like it,C
+3,Meaning of the idiom piece of cake?,Dessert,Very easy,Very hard,Expensive,B
+3,Past tense of write?,Writed,Wrote,Written,Writing,B
+3,Choose the correct article: ___ apple a day.,A,An,The,No article,B
+3,Which word is an adjective?,Slowly,Slow,Slowness,Slowed,B
+3,Opposite of generous?,Kind,Stingy,Giving,Rich,B
+3,Which is a conjunction?,But,Table,Happy,Jump,A
+3,Correct preposition: He is good ___ maths.,in,on,at,of,C
+3,A person who writes books?,Editor,Author,Printer,Reader,B
+3,Which punctuation ends a question?,Period,Comma,Question mark,Colon,C
+3,Synonym of brave?,Timid,Courageous,Afraid,Weak,B
+3,Which is a compound word?,Sunflower,Flower,Sun,Yellow,A
+3,Choose the correct form: They ___ playing.,is,am,are,be,C
+3,Meaning of annual?,Daily,Weekly,Monthly,Yearly,D

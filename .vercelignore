@@ -1,0 +1,11 @@
+node_modules
+web/node_modules
+web/dist
+server/node_modules
+.env
+questions
+caddy
+deploy
+Dockerfile
+docker-compose.yml
+loadtest.js
